@@ -1,0 +1,13 @@
+{
+  "name": "fd-init",
+  "description": "Initialize the Feature Design (FD) tracking system in any project",
+  "version": "1.0.0",
+  "author": {
+    "name": "Hugo Dias",
+    "url": "https://github.com/hugodias"
+  },
+  "homepage": "https://github.com/hugodias/fd-init",
+  "repository": "https://github.com/hugodias/fd-init",
+  "license": "MIT",
+  "keywords": ["feature-design", "project-management", "tracking", "workflow"]
+}
